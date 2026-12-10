@@ -1,20 +1,20 @@
 {
-  "name": "heyducky",
-  "package": "heyducky",
-  "version": "1.0.0",
-  "title": "مكتبة heyducky للغة APL",
-  "description": "مكتبة heyducky للغة APL. كلمات عربية للغة APL تلف حزمة heyducky.",
-  "entry": "heyducky_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "heyducky"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "heyducky"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-heyducky"
+ "name": "heyducky",
+ "package": "heyducky",
+ "version": "1.0.0",
+ "title": "مكتبة heyducky للغة APL",
+ "description": "مساعد تصحيح صوتي تفاعلي بأسماء عربية: إعداداته وحفظها.",
+ "entry": "heyducky_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "heyducky"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "heyducky"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-heyducky"
 }
